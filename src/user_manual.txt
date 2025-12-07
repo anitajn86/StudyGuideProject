@@ -1,6 +1,13 @@
 Run the files in the src folder in order. Use the command 'python -m src.file' i.e 
 'python -m src.setup' in the bash terminal. 
 
+Required secrets for your .env
+NEO4J_URI
+NEO4J_USER
+NEO4J_PASSWORD
+YOUTUBE_API_KEY
+SERPAPI_KEY
+
 STUDYGUIDEPROJECT/
 data/—---------------------------------->contains csv files, data from searches & visualization
 evaluation_results/—-------------->results from evaluation of system on test queries
