@@ -1,0 +1,3 @@
+# StudyGuide — Cognitive Learning Assistant
+
+StudyGuide is a prototype educational recommender system designed to support Ugandan university students studying ICT-related courses. It uses natural language processing to understand student queries, a Neo4j knowledge graph to reason about concepts, and a simple web interface to recommend helpful videos and practice questions. The system aims to improve access to quality learning materials in line with Uganda’s digital transformation goals. This is an early version focused on core cognitive capabilities, with future enhancements planned for faster performance, more diverse resources, and personalization.
