@@ -1,0 +1,25 @@
+Run the files in the src folder in order. Use the command 'python -m src.file' i.e 
+'python -m src.setup' in the bash terminal. 
+
+STUDYGUIDEPROJECT/
+data/—---------------------------------->contains csv files, data from searches & visualization
+evaluation_results/—-------------->results from evaluation of system on test queries
+src/—----------------------------------->contains python modules and scripts
+|-------setup.py—--------------------->helper to mount, load env, driver initialisation
+|-------reader.py—-------------------->robust csv reader (mac-roman BOM fix)
+|-------combine_and_clean.py—-->combine CSVs, text clean, tokenize (NLP)
+|-------search_resources.py—----->Youtube search via API + Article search via SerpAPI
+|-------analysis.py—------------------>exploratory visuals
+|-------embeddings.py—------------>batch embeddings functions
+|-------neo4j_graph.py—------------>create nodes & edges, store embedding vectors
+|-------semantic_search.py—------>such function for results using cosine similarity
+|-------llm_response.py—----------->RAG prompt + LLM wrapper 
+|-------gradio_ui.py—---------------->user interface
+|-------check_resources.py—------>testing availability of resources
+|-------evaluation.py—--------------->cognitive system evaluation
+|-------queries.py—------------------->cypher queries to query the neo4j graph 
+venv/
+.gitignore
+.env
+requirements.txt
+README.md

@@ -1,0 +1,160 @@
+{
+  "evaluation_date": "2025-12-06T20:21:26.971680",
+  "num_queries_evaluated": 10,
+  "avg_response_time": 96.24309954643249,
+  "avg_relevance_score": 0.5125757575757575,
+  "avg_resource_match_rate": 0.7000000000000001,
+  "avg_resources_per_query": 3.0,
+  "detailed_results": [
+    {
+      "query": "What is a binary search tree?",
+      "response_time": 68.39662837982178,
+      "relevance_score": 0.8,
+      "resource_match_rate": 0.7,
+      "resource_stats": {
+        "video_count": 3,
+        "article_count": 0,
+        "total_resources": 3,
+        "unique_channels": 3,
+        "unique_topics": 1,
+        "total_urls": 3
+      },
+      "answer_preview": "A binary search tree is a data structure that stores elements in a sorted and balanced manner. It consists of nodes, where each node has two children, one representing the left child and another repre..."
+    },
+    {
+      "query": "Explain linked lists and their types",
+      "response_time": 100.88165616989136,
+      "relevance_score": 0.7272727272727273,
+      "resource_match_rate": 0.7,
+      "resource_stats": {
+        "video_count": 3,
+        "article_count": 0,
+        "total_resources": 3,
+        "unique_channels": 2,
+        "unique_topics": 6,
+        "total_urls": 3
+      },
+      "answer_preview": "Linked lists are a data structure that consists of a collection of elements, each containing a value and a pointer to the next element in the list. A linked list is different from other data structure..."
+    },
+    {
+      "query": "How do stacks work in programming?",
+      "response_time": 105.87451720237732,
+      "relevance_score": 0.7272727272727273,
+      "resource_match_rate": 0.7,
+      "resource_stats": {
+        "video_count": 3,
+        "article_count": 0,
+        "total_resources": 3,
+        "unique_channels": 3,
+        "unique_topics": 12,
+        "total_urls": 3
+      },
+      "answer_preview": "Stacks are a type of data structure that work by maintaining a last-in, first-out (LIFO) order. This means that the elements in a stack are added and removed from the top to bottom, unlike linked list..."
+    },
+    {
+      "query": "What are queues and their operations?",
+      "response_time": 116.52446007728577,
+      "relevance_score": 0.45454545454545453,
+      "resource_match_rate": 0.7,
+      "resource_stats": {
+        "video_count": 3,
+        "article_count": 0,
+        "total_resources": 3,
+        "unique_channels": 3,
+        "unique_topics": 17,
+        "total_urls": 3
+      },
+      "answer_preview": "Queues are a fundamental concept in computer science used for storing and managing data. A queue is an ordered collection of entities, where each entity has a position in the queue. The basic operatio..."
+    },
+    {
+      "query": "Explain graph traversal algorithms",
+      "response_time": 85.57815361022949,
+      "relevance_score": 0.7777777777777778,
+      "resource_match_rate": 0.7,
+      "resource_stats": {
+        "video_count": 3,
+        "article_count": 0,
+        "total_resources": 3,
+        "unique_channels": 2,
+        "unique_topics": 4,
+        "total_urls": 3
+      },
+      "answer_preview": "Graph traversal algorithms are a set of techniques used to find the shortest path between two nodes in a graph. These algorithms are useful when we need to find an optimal route from one location to a..."
+    },
+    {
+      "query": "What is dynamic programming?",
+      "response_time": 68.68646121025085,
+      "relevance_score": 0.25,
+      "resource_match_rate": 0.7,
+      "resource_stats": {
+        "video_count": 3,
+        "article_count": 0,
+        "total_resources": 3,
+        "unique_channels": 2,
+        "unique_topics": 1,
+        "total_urls": 3
+      },
+      "answer_preview": "Dynamic programming is a method of solving complex problems by breaking them down into smaller, simpler subproblems that can be solved more easily. It involves creating a table of possible solutions t..."
+    },
+    {
+      "query": "How does hash table work?",
+      "response_time": 112.62183380126953,
+      "relevance_score": 0.4444444444444444,
+      "resource_match_rate": 0.7,
+      "resource_stats": {
+        "video_count": 3,
+        "article_count": 0,
+        "total_resources": 3,
+        "unique_channels": 3,
+        "unique_topics": 0,
+        "total_urls": 3
+      },
+      "answer_preview": "A hash table is a data structure that stores key-value pairs in a way that allows for efficient retrieval of data. The basic idea behind hashing is to take an input key and generate a fixed-size array..."
+    },
+    {
+      "query": "Explain tree data structures",
+      "response_time": 108.40869641304016,
+      "relevance_score": 0.5,
+      "resource_match_rate": 0.7,
+      "resource_stats": {
+        "video_count": 3,
+        "article_count": 0,
+        "total_resources": 3,
+        "unique_channels": 3,
+        "unique_topics": 1,
+        "total_urls": 3
+      },
+      "answer_preview": "Explain tree data structures are a type of data structure that stores data in a hierarchical manner. A tree is made up of nodes connected by edges. Each node has a value and a reference to its left an..."
+    },
+    {
+      "query": "What are sorting algorithms?",
+      "response_time": 108.05077195167542,
+      "relevance_score": 0.1111111111111111,
+      "resource_match_rate": 0.7,
+      "resource_stats": {
+        "video_count": 3,
+        "article_count": 0,
+        "total_resources": 3,
+        "unique_channels": 3,
+        "unique_topics": 1,
+        "total_urls": 3
+      },
+      "answer_preview": "Sorting algorithms are a set of techniques used to organize and arrange data in a specific order. They are designed to find the best possible arrangement of data based on a given criteria such as time..."
+    },
+    {
+      "query": "How does recursion work?",
+      "response_time": 87.40781664848328,
+      "relevance_score": 0.3333333333333333,
+      "resource_match_rate": 0.7,
+      "resource_stats": {
+        "video_count": 3,
+        "article_count": 0,
+        "total_resources": 3,
+        "unique_channels": 2,
+        "unique_topics": 2,
+        "total_urls": 3
+      },
+      "answer_preview": "Recursion is a programming technique where a function calls itself repeatedly until a specific condition is met. The function then returns to the original function and repeats the process until the co..."
+    }
+  ]
+}

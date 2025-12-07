@@ -1,0 +1,1520 @@
+[
+  {
+    "query": "Binary Search Tree",
+    "title": "Binary Search Tree",
+    "url": "https://www.geeksforgeeks.org/dsa/binary-search-tree-data-structure/",
+    "snippet": "A Binary Search Tree (BST) is a type of binary tree data structure in which each node contains a unique key and satisfies a specific ordering property."
+  },
+  {
+    "query": "Binary Search Tree",
+    "title": "Binary search tree",
+    "url": "https://en.wikipedia.org/wiki/Binary_search_tree",
+    "snippet": "In computer science, a binary search tree (BST), also called an ordered or sorted binary tree, is a rooted binary tree data structure"
+  },
+  {
+    "query": "Binary Search Tree",
+    "title": "DSA Binary Search Trees",
+    "url": "https://www.w3schools.com/dsa/dsa_data_binarysearchtrees.php",
+    "snippet": "A Binary Search Tree (BST) is a binary tree where left children have lower values, right children higher, and subtrees are also BSTs."
+  },
+  {
+    "query": "Binary Search Tree",
+    "title": "Binary Search Trees",
+    "url": "https://users.cs.duke.edu/~reif/courses/alglectures/skiena.lectures/lecture8.pdf",
+    "snippet": "Binary search trees provide a data structure which ef- ciently supports all six dictionary operations. A binary tree is a rooted tree where each node contains."
+  },
+  {
+    "query": "Binary Search Tree",
+    "title": "Binary Search Tree(BST)",
+    "url": "https://www.programiz.com/dsa/binary-search-tree",
+    "snippet": "A binary search tree is a data structure that quickly allows us to maintain a sorted list of numbers. Also, you will find working examples of Binary Search ..."
+  },
+  {
+    "query": "Binary Search Tree",
+    "title": "Binary Search Tree Visualization",
+    "url": "https://www.cs.usfca.edu/~galles/visualization/BST.html",
+    "snippet": "Binary Search Tree. Animation Speed. w: h: Algorithm Visualizations."
+  },
+  {
+    "query": "Binary Search Tree",
+    "title": "Search in a Binary Search Tree",
+    "url": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+    "snippet": "Given a BST root and integer val, find the node with value val and return its subtree. If no such node exists, return null."
+  },
+  {
+    "query": "Binary Search Tree",
+    "title": "Binary Search Trees - CS 225",
+    "url": "https://courses.grainger.illinois.edu/cs225/fa2022/resources/bst/",
+    "snippet": "A binary search tree (BST) is a binary tree where left subtree nodes are less than the root, and right subtree nodes are greater than the root."
+  },
+  {
+    "query": "Doubly Linked List",
+    "title": "Doubly Linked List Tutorial",
+    "url": "https://www.geeksforgeeks.org/dsa/doubly-linked-list/",
+    "snippet": "A doubly linked list is a more complex data structure than a singly linked list, but it offers several advantages. The main advantage of a ..."
+  },
+  {
+    "query": "Doubly Linked List",
+    "title": "Doubly linked list",
+    "url": "https://en.wikipedia.org/wiki/Doubly_linked_list",
+    "snippet": "In computer science, a doubly linked list is a linked data structure that consists of a set of sequentially linked records called nodes. Each node contains ..."
+  },
+  {
+    "query": "Doubly Linked List",
+    "title": "DSA Linked Lists Types",
+    "url": "https://www.w3schools.com/dsa/dsa_data_linkedlists_types.php",
+    "snippet": "A doubly linked list has nodes with addresses to both the previous and the next node, like in the image below, and therefore takes up more memory. But doubly ..."
+  },
+  {
+    "query": "Doubly Linked List",
+    "title": "Doubly Linked List Data Structure",
+    "url": "https://www.tutorialspoint.com/data_structures_algorithms/doubly_linked_list_algorithm.htm",
+    "snippet": "Doubly Linked List is a variation of Linked list in which navigation is possible in both ways, forward as well as backward easily as compared to Single Linked ..."
+  },
+  {
+    "query": "Doubly Linked List",
+    "title": "Doubly Linked List (With code)",
+    "url": "https://www.programiz.com/dsa/doubly-linked-list",
+    "snippet": "A doubly linked list is a type of linked list in which each node consists of 3 components: *prev - address of the previous node; data - data item ..."
+  },
+  {
+    "query": "Doubly Linked List",
+    "title": "Singly and Doubly Linked Lists - Windows drivers",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/singly-and-doubly-linked-lists",
+    "snippet": "A doubly linked list consists of a list head plus some number of list entries. (The number of list entries is zero if the list is empty.) Each ..."
+  },
+  {
+    "query": "Doubly Linked List",
+    "title": "singly linked list vs doubly linked list : r/learnprogramming",
+    "url": "https://www.reddit.com/r/learnprogramming/comments/yh3c4d/singly_linked_list_vs_doubly_linked_list/",
+    "snippet": "A doubly linked list has two advantages. First, you can traverse it backwards. Second, you can easily insert something into the list before or ..."
+  },
+  {
+    "query": "Doubly Linked List",
+    "title": "Doubly Linked List in C",
+    "url": "https://www.geeksforgeeks.org/c/doubly-linked-list-in-c/",
+    "snippet": "A doubly linked list is a type of linked list in which each node contains 3 parts, a data part and two addresses, one points to the previous node and one for ..."
+  },
+  {
+    "query": "Doubly Linked List",
+    "title": "9.6. Doubly Linked Lists",
+    "url": "https://opendsa-server.cs.vt.edu/ODSA/Books/Everything/html/ListDouble.html",
+    "snippet": "A doubly linked list allows convenient access from a list node to the next node and also to the preceding node on the list."
+  },
+  {
+    "query": "Graph",
+    "title": "Graphing Calculator",
+    "url": "https://www.desmos.com/calculator",
+    "snippet": "Explore math with our beautiful, free online graphing calculator. Graph functions, plot points, visualize algebraic equations, add sliders, animate graphs, ..."
+  },
+  {
+    "query": "Graph",
+    "title": "Graph theory",
+    "url": "https://en.wikipedia.org/wiki/Graph_theory",
+    "snippet": "In mathematics and computer science, graph theory is the study of graphs, which are mathematical structures used to model pairwise relations between objects."
+  },
+  {
+    "query": "Graph",
+    "title": "Graphing Calculator",
+    "url": "https://www.mathway.com/Graph",
+    "snippet": "Free graphing calculator instantly graphs your math problems."
+  },
+  {
+    "query": "Graph",
+    "title": "Graph Maker - Create online charts & diagrams in minutes",
+    "url": "https://www.canva.com/graphs/",
+    "snippet": "Easily create your customized charts & diagrams with Canva's free online graph maker. Choose from 20+ chart types & hundreds of templates."
+  },
+  {
+    "query": "Graph",
+    "title": "Graph",
+    "url": "https://en.wikipedia.org/wiki/Graph",
+    "snippet": "Mathematics · Graph (discrete mathematics), a structure made of vertices and edges. Graph theory, the study of such graphs and their properties · Graph ( ..."
+  },
+  {
+    "query": "Graph",
+    "title": "Microsoft Graph Dev Center | APIs and app development",
+    "url": "https://developer.microsoft.com/en-us/graph",
+    "snippet": "Microsoft Graph is the unified API for modern work. Use the data and intelligence in Microsoft 365 to build apps that reach millions of users."
+  },
+  {
+    "query": "Graph",
+    "title": "The Graph",
+    "url": "https://thegraph.com/",
+    "snippet": "The Graph is an indexing protocol for organizing blockchain data and making it easily accessible with GraphQL."
+  },
+  {
+    "query": "Graph",
+    "title": "GRAPH Definition & Meaning",
+    "url": "https://www.merriam-webster.com/dictionary/graph",
+    "snippet": "1. a diagram (such as a series of one or more points, lines, line segments, curves, or areas) that represents the variation of a variable in comparison with ..."
+  },
+  {
+    "query": "Graph",
+    "title": "Create a Graph - Build Online Charts Easily and For Free",
+    "url": "https://www.chartgo.com/home.html",
+    "snippet": "Create vibrant, professional graphs instantly with ChartGo – a free and easy-to-use tool for bar charts, line charts, pie charts, and more."
+  },
+  {
+    "query": "Hashing",
+    "title": "Hashing in Data Structure",
+    "url": "https://www.geeksforgeeks.org/dsa/hashing-data-structure/",
+    "snippet": "Hashing is a technique used in data structures that efficiently stores and retrieves data in a way that allows for quick access."
+  },
+  {
+    "query": "Hashing",
+    "title": "Hash function",
+    "url": "https://en.wikipedia.org/wiki/Hash_function",
+    "snippet": "Hashing is a computationally- and storage-space-efficient form of data access that avoids the non-constant access time of ordered and unordered lists and ..."
+  },
+  {
+    "query": "Hashing",
+    "title": "What Is Hashing in Cybersecurity?",
+    "url": "https://www.crowdstrike.com/en-us/cybersecurity-101/data-protection/data-hashing/",
+    "snippet": "In the context of cybersecurity, hashing is a way to keep sensitive information and data — including passwords, messages, and documents ..."
+  },
+  {
+    "query": "Hashing",
+    "title": "What is Hashing?",
+    "url": "https://www.codecademy.com/resources/blog/what-is-hashing",
+    "snippet": "Hashing is a one-way process that turns data into a fixed-size string of characters, which is unique to that data. Once the data is hashed, it ..."
+  },
+  {
+    "query": "Hashing",
+    "title": "Hashing",
+    "url": "https://samwho.dev/hashing/",
+    "snippet": "In this post, we're going to demystify hash functions. We're going to start by looking at a simple hash function, then we're going to learn how to test if a ..."
+  },
+  {
+    "query": "Hashing",
+    "title": "What is Hashing and How Does it Work?",
+    "url": "https://www.sentinelone.com/cybersecurity-101/cybersecurity/hashing/",
+    "snippet": "Hashing is a one-way encryption technique that converts data into a fixed-length string of characters. You can't reverse this process to get the ..."
+  },
+  {
+    "query": "Hashing",
+    "title": "What is hashing and how does it work?",
+    "url": "https://www.techtarget.com/searchdatamanagement/definition/hashing",
+    "snippet": "Hashing is the process of transforming any given key or a string of characters into another value. This is usually represented by a shorter, fixed-length value ..."
+  },
+  {
+    "query": "Hashing",
+    "title": "Hashing Algorithm Overview: Types, Methodologies & Usage",
+    "url": "https://www.okta.com/identity-101/hashing-algorithms/",
+    "snippet": "A hashing algorithm is a mathematical function that garbles data and makes it unreadable. Hashing algorithms are one-way programs, so the text can't be ..."
+  },
+  {
+    "query": "Lists",
+    "title": "Microsoft Lists App | Microsoft 365",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/microsoft-lists",
+    "snippet": "Your smart information-tracking app in Microsoft 365. Work with anyone, anywhere. Configure your lists to better organize events, issues, and assets."
+  },
+  {
+    "query": "Lists",
+    "title": "Google Keep - Notes and lists - Apps on Google Play",
+    "url": "https://play.google.com/store/apps/details?id=com.google.android.keep&hl=en_US",
+    "snippet": "Quickly capture and share your thoughts, manage your to-dos, and stay organized. Google Keep has all of the functionality you need, with advanced security and ..."
+  },
+  {
+    "query": "Lists",
+    "title": "Microsoft Lists - App Store - Apple",
+    "url": "https://apps.apple.com/us/app/microsoft-lists/id1530637363",
+    "snippet": "Microsoft Lists is a Microsoft 365 app that helps you track information and organize your work. Lists are simple, smart, and flexible."
+  },
+  {
+    "query": "Lists",
+    "title": "Microsoft Lists help & learning",
+    "url": "https://support.microsoft.com/en-us/microsoft-lists",
+    "snippet": "Create a list in minutes. Build and share lists to help you track issues, assets, routines, contacts, inventory, and more."
+  },
+  {
+    "query": "Lists",
+    "title": "Lists To do - App Store - Apple",
+    "url": "https://apps.apple.com/us/app/lists-to-do/id571626623",
+    "snippet": "Organise all your tasks, lists and to-do. Punch of productivity. Managing tasks, lists, to-dos and checklists has never been this easy."
+  },
+  {
+    "query": "Lists",
+    "title": "I am trying to understand Microsoft Lists, help me out!",
+    "url": "https://www.reddit.com/r/Office365/comments/1ixekny/i_am_trying_to_understand_microsoft_lists_help_me/",
+    "snippet": "Microsoft Lists is a structured data tool in Microsoft 365 that replaces Excel-based forms with an automated, centralized system. How It Works ..."
+  },
+  {
+    "query": "Lists",
+    "title": "Python Lists",
+    "url": "https://www.w3schools.com/python/python_lists.asp",
+    "snippet": "Lists are used to store multiple items in a single variable. Lists are one of 4 built-in data types in Python used to store collections of data."
+  },
+  {
+    "query": "Lists",
+    "title": "A first look at Microsoft Lists",
+    "url": "https://www.youtube.com/watch?v=plshQSoe_OY",
+    "snippet": "Lists is your smart information tracking app in Microsoft 365 to create share and track work across your team."
+  },
+  {
+    "query": "Nodes",
+    "title": "Play Nodes – Free Daily Vertex & Connections Puzzle Game",
+    "url": "https://www.nodes-game.com/",
+    "snippet": "Welcome to Nodes, a calming daily puzzle game where you connect each vertex — like in the popular NYT Vertex game — to reveal beautiful triangle-based images."
+  },
+  {
+    "query": "Nodes",
+    "title": "Node (networking)",
+    "url": "https://en.wikipedia.org/wiki/Node_(networking)",
+    "snippet": "A physical network node is an electronic device that is attached to a network, and is capable of creating, receiving, or transmitting information over a ..."
+  },
+  {
+    "query": "Nodes",
+    "title": "NODE Definition & Meaning",
+    "url": "https://www.merriam-webster.com/dictionary/node",
+    "snippet": "1. a : a pathological swelling or enlargement (as of a rheumatic joint) b : a discrete mass of one kind of tissue enclosed in tissue of a different kind."
+  },
+  {
+    "query": "Nodes",
+    "title": "NODE Definition & Meaning",
+    "url": "https://www.dictionary.com/browse/node",
+    "snippet": "noun · a centering point of component parts. · a knot, protuberance, or knob. · Anatomy., a knotlike mass of tissue. · Pathology., a circumscribed swelling."
+  },
+  {
+    "query": "Nodes",
+    "title": "Home · Nodes – a new way to create with code | https://nodes.io",
+    "url": "https://nodes.io/",
+    "snippet": "Nodes is your thinking space for exploring ideas with code. What if programming was about ideas, not semicolons? Compose, abstract, generalise."
+  },
+  {
+    "query": "Nodes",
+    "title": "Node definition",
+    "url": "https://mathinsight.org/definition/network_node",
+    "snippet": "A node (or vertex) of a network is one of the objects that are connected together. The connections between the nodes are called edges or links."
+  },
+  {
+    "query": "Nodes",
+    "title": "What is a Network Node? | Definition from TechTarget",
+    "url": "https://www.techtarget.com/searchnetworking/definition/node",
+    "snippet": "A network node is a connection point in a communications network. This point, often known as an endpoint, is attached to the network and can send and receive ..."
+  },
+  {
+    "query": "Nodes",
+    "title": "Nodes: Calm Puzzle Game - Apps on Google Play",
+    "url": "https://play.google.com/store/apps/details?id=com.nartapps.nodes&hl=en_US",
+    "snippet": "Relax by Drawing. New Levels with Every Update and a Fresh Puzzle Every Day! Uncover eye-pleasing images as you connect dots in this calm, ..."
+  },
+  {
+    "query": "Nodes",
+    "title": "Nodes: Connect Dots to Relax - App Store - Apple",
+    "url": "https://apps.apple.com/us/app/nodes-connect-dots-to-relax/id6498960573",
+    "snippet": "Relax and discover calm and focus with daily dot-connecting puzzles for adults. Simple, elegant, and satisfying — with a new hand-crafted puzzle every day."
+  },
+  {
+    "query": "Pointers",
+    "title": "Pointers in C",
+    "url": "https://www.geeksforgeeks.org/c/c-pointers/",
+    "snippet": "A pointer is a variable that stores the memory address of another variable. Instead of holding a direct value, it holds the address where the value is stored ..."
+  },
+  {
+    "query": "Pointers",
+    "title": "Pointer (computer programming)",
+    "url": "https://en.wikipedia.org/wiki/Pointer_(computer_programming)",
+    "snippet": "A pointer is an object in many programming languages that stores a memory address. This can be that of another value located in computer memory."
+  },
+  {
+    "query": "Pointers",
+    "title": "C Pointers",
+    "url": "https://www.w3schools.com/c/c_pointers.php",
+    "snippet": "A pointer is a variable that stores the memory address of another variable as its value. A pointer variable points to a data type (like int) of the same type."
+  },
+  {
+    "query": "Pointers",
+    "title": "Pointers",
+    "url": "https://cplusplus.com/doc/tutorial/pointers/",
+    "snippet": "Pointers are said to \"point to\" the variable whose address they store. An interesting property of pointers is that they can be used to access the variable they ..."
+  },
+  {
+    "query": "Pointers",
+    "title": "What are Pointers in C++? What are they even used ...",
+    "url": "https://www.reddit.com/r/learnprogramming/comments/1hla3ri/what_are_pointers_in_c_what_are_they_even_used/",
+    "snippet": "Pointer is a variable that stores an address in memory. When you pass a variable to a function you create a copy of it."
+  },
+  {
+    "query": "Pointers",
+    "title": "Pointer Dog Breed Information",
+    "url": "https://www.akc.org/dog-breeds/pointer/",
+    "snippet": "The Pointer is the ultimate expression of canine power and grace. The breed's name is its job description: Pointers point game birds, and they have been ..."
+  },
+  {
+    "query": "Pointers",
+    "title": "Unsafe code, pointers to data, and function pointers - C# ...",
+    "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/unsafe-code",
+    "snippet": "Passing pointers between methods can cause undefined behavior. Consider a method that returns a pointer to a local variable through an in , out ..."
+  },
+  {
+    "query": "Pointers",
+    "title": "Pointers in C: when to use the ampersand and the asterisk?",
+    "url": "https://stackoverflow.com/questions/2094666/pointers-in-c-when-to-use-the-ampersand-and-the-asterisk",
+    "snippet": "& means the address of a variable and that * can be used in front of a pointer variable to get the value of the object that is pointed to by the pointer."
+  },
+  {
+    "query": "Python Review",
+    "title": "Python Quick Review",
+    "url": "https://dev.to/jumashafara/python-quick-review-4on1",
+    "snippet": "Python is a great general-purpose programming language on its own, but with the help of a few popular libraries (numpy, scipy, matplotlib) it becomes a ..."
+  },
+  {
+    "query": "Python Review",
+    "title": "Any good ways to review python? : r/learnpython",
+    "url": "https://www.reddit.com/r/learnpython/comments/uz31jk/any_good_ways_to_review_python/",
+    "snippet": "Try skimming through the official Python tutorial. That way you can go through just the parts you don't know while being sure to learn idiomatic Python."
+  },
+  {
+    "query": "Python Review",
+    "title": "Python Review",
+    "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1194/readings/python-review.pdf",
+    "snippet": "+ Python is a widely used, general purpose programming language. + Easy to start working with. + Scientific computation functionality similar to ..."
+  },
+  {
+    "query": "Python Review",
+    "title": "1.7. Review of Basic Python",
+    "url": "https://runestone.academy/ns/books/published/pythonds/Introduction/ReviewofBasicPython.html",
+    "snippet": "Python is a modern, easy-to-learn, object-oriented programming language. It has a powerful set of built-in data types and easy-to-use control constructs."
+  },
+  {
+    "query": "Python Review",
+    "title": "Learn Python - Free Interactive Python Tutorial",
+    "url": "https://www.learnpython.org/",
+    "snippet": "Get started learning Python with DataCamp's free Intro to Python tutorial. Learn Data Science by completing interactive coding challenges and watching videos."
+  },
+  {
+    "query": "Python Review",
+    "title": "Python Tutorial",
+    "url": "https://www.w3schools.com/python/",
+    "snippet": "Learn Python. Python is a popular programming language. Python can be used on a server to create web applications. Start learning Python now."
+  },
+  {
+    "query": "Python Review",
+    "title": "Suggestions For Learning Python",
+    "url": "https://discuss.python.org/t/suggestions-for-learning-python/52429",
+    "snippet": "Does anyone have any suggestions to learn Python? I am still young and have a huge dream of becoming a Python developer someday, and I need to find any ..."
+  },
+  {
+    "query": "Queues",
+    "title": "Queue (abstract data type)",
+    "url": "https://en.wikipedia.org/wiki/Queue_(abstract_data_type)",
+    "snippet": "In computer science, a queue is an abstract data type that serves as an ordered collection of entities. By convention, the end of the queue where elements ..."
+  },
+  {
+    "query": "Queues",
+    "title": "Queue Data Structure",
+    "url": "https://www.geeksforgeeks.org/dsa/queue-data-structure/",
+    "snippet": "A Queue Data Structure is a fundamental concept in computer science used for storing and managing data in a specific order."
+  },
+  {
+    "query": "Queues",
+    "title": "DSA Queues",
+    "url": "https://www.w3schools.com/dsa/dsa_data_queues.php",
+    "snippet": "Queues can be implemented by using arrays or linked lists. Queues can be used to implement job scheduling for an office printer, order processing for e-tickets."
+  },
+  {
+    "query": "Queues",
+    "title": "Queues | Occupancy AI",
+    "url": "https://www.queues.com/",
+    "snippet": "Queues Occupancy AI optimizes stadium operations - reduce wait times, manage occupancy, and ensure fire marshal compliance with advanced analytics and ..."
+  },
+  {
+    "query": "Queues",
+    "title": "Queues",
+    "url": "https://www.rabbitmq.com/docs/queues",
+    "snippet": "A queue in RabbitMQ is an ordered collection of messages. Messages are enqueued and dequeued (delivered to consumers) in a (FIFO (\"first in, first out\") manner."
+  },
+  {
+    "query": "Queues",
+    "title": "QUEUE Definition & Meaning",
+    "url": "https://www.merriam-webster.com/dictionary/queue",
+    "snippet": "The meaning of QUEUE is a waiting line especially of people or vehicles. How to use queue in a sentence. Is it que, queue, or q?"
+  },
+  {
+    "query": "Queues",
+    "title": "Overview · Cloudflare Queues docs",
+    "url": "https://developers.cloudflare.com/queues/",
+    "snippet": "Cloudflare Queues allows you to batch, retry and delay messages. Use Batching, Retries and Delays. Dead Letter Queues. Redirect your messages ..."
+  },
+  {
+    "query": "Queues",
+    "title": "Queues",
+    "url": "https://adacomputerscience.org/concepts/struct_queue",
+    "snippet": "A queue is an abstract data type that holds an ordered, linear sequence of items. You can describe it as a first in, first out (FIFO) structure; ..."
+  },
+  {
+    "query": "Queues",
+    "title": "4.10. What Is a Queue?",
+    "url": "https://runestone.academy/ns/books/published/pythonds/BasicDS/WhatIsaQueue.html",
+    "snippet": "A queue is an ordered collection of items where the addition of new items happens at one end, called the “rear,” and the removal of existing items occurs at ..."
+  },
+  {
+    "query": "Recursion",
+    "title": "Recursion: Pioneering AI Drug Discovery",
+    "url": "https://www.recursion.com/",
+    "snippet": "Recursion uses AI trained on cell images to understand biological space, data and AI to bring better medicines faster, and machine learning to design optimized ..."
+  },
+  {
+    "query": "Recursion",
+    "title": "Recursion",
+    "url": "https://en.wikipedia.org/wiki/Recursion",
+    "snippet": "Recursion occurs when the definition of a concept or process depends on a simpler or previous version of itself."
+  },
+  {
+    "query": "Recursion",
+    "title": "Recursion by Blake Crouch",
+    "url": "https://www.goodreads.com/book/show/42046112-recursion",
+    "snippet": "An intricate science-fiction puzzle box about time, identity, and memory, Recursion is a thriller as only Blake Crouch could imagine it."
+  },
+  {
+    "query": "Recursion",
+    "title": "Introduction to Recursion",
+    "url": "https://www.geeksforgeeks.org/dsa/introduction-to-recursion-2/",
+    "snippet": "The process in which a function calls itself directly or indirectly is called recursion and the corresponding function is called a recursive ..."
+  },
+  {
+    "query": "Recursion",
+    "title": "Recursion (article) | Recursive algorithms",
+    "url": "https://www.khanacademy.org/computing/computer-science/algorithms/recursive-algorithms/a/recursion",
+    "snippet": "Recursion is solving a problem by solving a smaller instance of the same problem, unless the problem is so small that we can just solve it directly."
+  },
+  {
+    "query": "Recursion",
+    "title": "What is Recursion? : r/C_Programming",
+    "url": "https://www.reddit.com/r/C_Programming/comments/1aw0rcx/what_is_recursion/",
+    "snippet": "Simply put, recursion is when a function calls itself. This function computes the sum of all numbers from 0 to n. This is achieved here by ..."
+  },
+  {
+    "query": "Recursion",
+    "title": "Recursion - Glossary - MDN Web Docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/Recursion",
+    "snippet": "Recursion is when a function calls itself to solve problems with smaller sub-problems. It has a base case and a recursive case."
+  },
+  {
+    "query": "Recursion",
+    "title": "C Function Recursions",
+    "url": "https://www.w3schools.com/c/c_functions_recursion.php",
+    "snippet": "Recursion in C is when a function calls itself, breaking down complex problems. It can be efficient but requires careful handling to avoid issues."
+  },
+  {
+    "query": "Singly Linked List",
+    "title": "Singly Linked List Tutorial",
+    "url": "https://www.geeksforgeeks.org/dsa/singly-linked-list-tutorial/",
+    "snippet": "A singly linked list is a fundamental data structure, it consists of nodes where each node contains a data field and a reference to the next node in the linked ..."
+  },
+  {
+    "query": "Singly Linked List",
+    "title": "Linked list",
+    "url": "https://en.wikipedia.org/wiki/Linked_list",
+    "snippet": "Singly linked list. Singly linked lists contain nodes which have a 'value' field as well as 'next' field, which points to the next node in line of nodes. ..."
+  },
+  {
+    "query": "Singly Linked List",
+    "title": "DSA Linked Lists Types",
+    "url": "https://www.w3schools.com/dsa/dsa_data_linkedlists_types.php",
+    "snippet": "A singly linked list is the simplest kind of linked lists. It takes up less space in memory because each node has only one address to the next node, like in the ..."
+  },
+  {
+    "query": "Singly Linked List",
+    "title": "Linked List Data Structure",
+    "url": "https://www.tutorialspoint.com/data_structures_algorithms/linked_list_algorithms.htm",
+    "snippet": "Singly linked lists contain two \"buckets\" in one node; one bucket holds the data and the other bucket holds the address of the next node of the list. ..."
+  },
+  {
+    "query": "Singly Linked List",
+    "title": "Singly Linked List Problems",
+    "url": "https://www.geeksforgeeks.org/dsa/introduction-to-singly-linked-list/",
+    "snippet": "Singly linked list is a linear data structure in which the elements are not stored in contiguous memory locations and each element is connected only to its ..."
+  },
+  {
+    "query": "Singly Linked List",
+    "title": "C-LINKED LIST (Singly Linked List) | by Dev Frank",
+    "url": "https://medium.com/@Dev_Frank/c-linked-list-singly-linked-list-12aecb168834",
+    "snippet": "A linked list is a data structure used to store a collection of elements. Unlike arrays, linked lists do not store elements in contiguous memory locations."
+  },
+  {
+    "query": "Singly Linked List",
+    "title": "Data Structures Tutorials - Single Linked List with an example",
+    "url": "http://www.btechsmartclass.com/data_structures/single-linked-list.html",
+    "snippet": "Single linked list is a sequence of elements in which every element has link to its next element in the sequence."
+  },
+  {
+    "query": "Singly Linked List",
+    "title": "Singly Linked List in Data Structure (With Examples )",
+    "url": "https://www.wscubetech.com/resources/dsa/singly-linked-list-data-structure",
+    "snippet": "A singly linked list is a basic type of data structure that includes a series of connected nodes. Each node stores a piece of data and a link to the next node ..."
+  },
+  {
+    "query": "Stacks",
+    "title": "Stacks - The Leading Bitcoin L2 for Smart Contracts, Apps, DeFi",
+    "url": "https://www.stacks.co/",
+    "snippet": "Activate the Bitcoin economy with the leading Bitcoin L2. Use and build apps that leverage Bitcoin as a secure base layer."
+  },
+  {
+    "query": "Stacks",
+    "title": "Stacks",
+    "url": "https://www.theatlantic.com/games/stacks/",
+    "snippet": "Stack the words in an order and position that creates new words going horizontally. By Patrick Berry. December 6, 2025. Play"
+  },
+  {
+    "query": "Stacks",
+    "title": "Stacks - The financial close. Reimagined.",
+    "url": "https://stacks.ai/",
+    "snippet": "Stacks streamlines your monthly close with AI-powered tools, so your team can focus on what matters. Automate reconciliations, journal entries, variance ..."
+  },
+  {
+    "query": "Stacks",
+    "title": "Downtown Valpo Restaurant | Refined Comfort Fare | Stacks",
+    "url": "https://stacksvalpo.com/",
+    "snippet": "Discover the most popular restaurant in downtown Valpo, tucked into a casual, library-inspired setting. 150+ beers on tap, plus cocktails, wine and shots."
+  },
+  {
+    "query": "Stacks",
+    "title": "Stacks",
+    "url": "https://catchenlab.life.illinois.edu/stacks/",
+    "snippet": "Stacks is a software pipeline for building loci from short-read sequences, such as those generated on the Illumina platform. Stacks was developed to work ..."
+  },
+  {
+    "query": "Stacks",
+    "title": "Breakfast Menu - Stacks",
+    "url": "https://www.stacksrestaurant.com/breakfast",
+    "snippet": "Breakfast Menu · Breakfast Basics · Crêpes · Three Egg Scrambles · Skillets · Fritattas · Stacks House Specials · Our Super Omelets · All-American Favorite ..."
+  },
+  {
+    "query": "Stacks",
+    "title": "Stacks",
+    "url": "https://stackoverflow.design/",
+    "snippet": "Stacks provides everything you need to quickly design, build, and ship coherent experiences across all of Stack Overflow—from the brand and product itself, ..."
+  },
+  {
+    "query": "Stacks",
+    "title": "STACK Definition & Meaning",
+    "url": "https://www.merriam-webster.com/dictionary/stack",
+    "snippet": "The meaning of STACK is a large usually conical pile (as of hay, straw, or grain in the sheaf) left standing in the field for storage."
+  },
+  {
+    "query": "Stacks",
+    "title": "Organize, share, and collaborate—effortlessly with stacks",
+    "url": "https://dash.dropbox.com/features/stacks",
+    "snippet": "Stacks let your team group all types of content—files, apps, browser links, and more—and share them instantly, inside or outside your organization."
+  },
+  {
+    "query": "Data",
+    "title": "Data",
+    "url": "https://en.wikipedia.org/wiki/Data",
+    "snippet": "a collection of discrete or continuous values that convey information, describing the quantity, quality, fact, statistics, other basic units of meaning"
+  },
+  {
+    "query": "Data",
+    "title": "Data.gov Home - Data.gov",
+    "url": "https://data.gov/",
+    "snippet": "Here you will find data, tools, and resources to conduct research, develop web and mobile applications, design data visualizations, and more."
+  },
+  {
+    "query": "Data",
+    "title": "DATA Definition & Meaning",
+    "url": "https://www.merriam-webster.com/dictionary/data",
+    "snippet": "The meaning of DATA is factual information (such as measurements or statistics) used as a basis for reasoning, discussion, or calculation."
+  },
+  {
+    "query": "Data",
+    "title": "DATA | definition in the Cambridge English Dictionary",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/data",
+    "snippet": "information, especially facts or numbers, collected to be examined and considered and used to help with making decisions: The data shows that more than 80% of ..."
+  },
+  {
+    "query": "Data",
+    "title": "What is Data? | IBM",
+    "url": "https://www.ibm.com/think/topics/data",
+    "snippet": "Data is a collection of facts, numbers, words, observations or other useful information. Through data processing and data analysis, organizations transform ..."
+  },
+  {
+    "query": "Data",
+    "title": "data.org - Democratizing data, for good",
+    "url": "https://data.org/",
+    "snippet": "data.org brings together philanthropy, technology, academia, and social impact organizations to build the field of data science for social impact."
+  },
+  {
+    "query": "Data",
+    "title": "World Bank Open Data | Data",
+    "url": "https://data.worldbank.org/",
+    "snippet": "The World Bank open data site is expanding to Data360, a newly curated collection of data, analytics, and tools to foster development."
+  },
+  {
+    "query": "Data",
+    "title": "What is Data? - Definition from WhatIs.com",
+    "url": "https://www.techtarget.com/searchdatamanagement/definition/data",
+    "snippet": "Data is information translated into a form that is efficient for movement or processing. Relative to today's computers and transmission media, data is ..."
+  },
+  {
+    "query": "data",
+    "title": "Data",
+    "url": "https://en.wikipedia.org/wiki/Data",
+    "snippet": "a collection of discrete or continuous values that convey information, describing the quantity, quality, fact, statistics, other basic units of meaning"
+  },
+  {
+    "query": "data",
+    "title": "Data.gov Home - Data.gov",
+    "url": "https://data.gov/",
+    "snippet": "Here you will find data, tools, and resources to conduct research, develop web and mobile applications, design data visualizations, and more."
+  },
+  {
+    "query": "data",
+    "title": "DATA Definition & Meaning",
+    "url": "https://www.merriam-webster.com/dictionary/data",
+    "snippet": "The meaning of DATA is factual information (such as measurements or statistics) used as a basis for reasoning, discussion, or calculation."
+  },
+  {
+    "query": "data",
+    "title": "DATA | definition in the Cambridge English Dictionary",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/data",
+    "snippet": "information, especially facts or numbers, collected to be examined and considered and used to help decision-making, or information in an electronic form."
+  },
+  {
+    "query": "data",
+    "title": "What is Data? | IBM",
+    "url": "https://www.ibm.com/think/topics/data",
+    "snippet": "Data is a collection of facts, numbers, words, observations or other useful information. Through data processing and data analysis, organizations transform raw ..."
+  },
+  {
+    "query": "data",
+    "title": "data.org - Democratizing data, for good",
+    "url": "https://data.org/",
+    "snippet": "data.org is accelerating the power of data and AI to solve some of our greatest global challenges. We think globally and work locally to build the field of ..."
+  },
+  {
+    "query": "data",
+    "title": "World Bank Open Data | Data",
+    "url": "https://data.worldbank.org/",
+    "snippet": "World Bank Open Data provides free access to global development data, including Data360, World Development Indicators, and profiles on people, planet, ..."
+  },
+  {
+    "query": "data",
+    "title": "What is Data? - Definition from WhatIs.com",
+    "url": "https://www.techtarget.com/searchdatamanagement/definition/data",
+    "snippet": "Data is information translated into a form that is efficient for movement or processing. Relative to today's computers and transmission media, data is ..."
+  },
+  {
+    "query": "Documentation",
+    "title": "Documentation",
+    "url": "https://en.wikipedia.org/wiki/Documentation",
+    "snippet": "Documentation is any communicable material that is used to describe, explain or instruct regarding some attributes of an object, system or procedure"
+  },
+  {
+    "query": "Documentation",
+    "title": "DOCUMENTATION Definition & Meaning",
+    "url": "https://www.merriam-webster.com/dictionary/documentation",
+    "snippet": "1. The act or an instance of furnishing or authenticating with documents. 2. a : the provision of documents in substantiation also : documentary evidence."
+  },
+  {
+    "query": "Documentation",
+    "title": "What is documentation?",
+    "url": "https://swimm.io/learn/what-is-documentation/what-is-documentation-how-it-can-transform-your-organization",
+    "snippet": "Documentation is written information that describes and explains a product, system, or service. It can take many different forms, such as user manuals, ..."
+  },
+  {
+    "query": "Documentation",
+    "title": "Importance of Documentation | The Workstream",
+    "url": "https://www.atlassian.com/work-management/knowledge-sharing/documentation/importance-of-documentation",
+    "snippet": "Documentation collects all of the must-know information about a task, project, or team (from account logins to step-by-step instructions) in a centralized, ..."
+  },
+  {
+    "query": "Documentation",
+    "title": "What Is Documentation?",
+    "url": "https://airfocus.com/glossary/what-is-documentation/",
+    "snippet": "Documentation can provide an in-depth record of all critical decisions about a specific product or project. These may include defining strategic goals, changes, ..."
+  },
+  {
+    "query": "Documentation",
+    "title": "The Art of Writing Good Documentation | by Pragati Sinha",
+    "url": "https://medium.com/analysts-corner/the-art-of-writing-good-documentation-6e4ce4cd3126",
+    "snippet": "The art of creating, curating, and preserving quality project, product, and process documentation is facing a crisis in the age of “agile.”"
+  },
+  {
+    "query": "Documentation",
+    "title": "Technical documentation",
+    "url": "https://learn.microsoft.com/en-us/docs/",
+    "snippet": "Read in-depth developer documentation about Microsoft tools such as .NET, Azure, C++, and Microsoft Cloud. Explore by product or search our documentation."
+  },
+  {
+    "query": "Documentation",
+    "title": "DOCUMENTATION definition | Cambridge English Dictionary",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/documentation",
+    "snippet": "DOCUMENTATION meaning: 1. pieces of paper containing official information: 2. the instructions for using a computer…. Learn more."
+  },
+  {
+    "query": "Documentation",
+    "title": "How to Write Good Documentation: Home",
+    "url": "https://guides.lib.berkeley.edu/how-to-write-good-documentation",
+    "snippet": "This guide will help you to prepare your code for publishing through writing a good documentation."
+  },
+  {
+    "query": "Excel",
+    "title": "Free Online Spreadsheet Software: Excel | Microsoft 365",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/excel",
+    "snippet": "Microsoft Excel is the industry leading spreadsheet application and data analysis tool. Explore free spreadsheet software tools with advanced features in ..."
+  },
+  {
+    "query": "Excel",
+    "title": "Edit spreadsheets online for free | Microsoft Excel for the Web",
+    "url": "https://excel.cloud.microsoft/",
+    "snippet": "Welcome to Excel for free on the web. Sign in or sign up for free to start using Excel for the web right away, no installation or purchase required."
+  },
+  {
+    "query": "Excel",
+    "title": "Microsoft Excel - App Store - Apple",
+    "url": "https://apps.apple.com/us/app/microsoft-excel/id586683407",
+    "snippet": "Download Microsoft Excel and get the best way to create, organize and manage data and spreadsheets from your iPhone or iPad. To create or edit documents, sign ..."
+  },
+  {
+    "query": "Excel",
+    "title": "Microsoft Excel: Spreadsheets - Apps on Google Play",
+    "url": "https://play.google.com/store/apps/details?id=com.microsoft.office.excel&hl=en_US",
+    "snippet": "The Excel spreadsheet and budgeting app lets you create, view, edit and share files, charts and data. Excel's built-in file editor lets you manage your finances ..."
+  },
+  {
+    "query": "Excel",
+    "title": "Google Sheets: Online Spreadsheets & Templates",
+    "url": "https://workspace.google.com/products/sheets/",
+    "snippet": "Create online spreadsheets with Google Sheets. Collaborate in real-time from any device and leverage AI to generate formatting, analysis, and more."
+  },
+  {
+    "query": "Excel",
+    "title": "Microsoft Excel",
+    "url": "https://en.wikipedia.org/wiki/Microsoft_Excel",
+    "snippet": "Microsoft Excel is a popular spreadsheet editor developed by Microsoft for Windows, macOS, Android, iOS and iPadOS. It features calculation or computation ..."
+  },
+  {
+    "query": "Excel",
+    "title": "What is Microsoft Excel? Overivew, Definition",
+    "url": "https://corporatefinanceinstitute.com/resources/excel/excel-definition-overview/",
+    "snippet": "Microsoft Excel is a versatile spreadsheet software developed by Microsoft, used globally for organizing data and performing financial analysis."
+  },
+  {
+    "query": "Excel",
+    "title": "How to Use AI Agent Mode in Microsoft Excel (Step-by-Step)",
+    "url": "https://www.youtube.com/watch?v=cogFUuErCKo",
+    "snippet": "I'm showing you the biggest update to Excel in years AI agent mode it plans it executes and even corrects its own mistakes."
+  },
+  {
+    "query": "Flow Chart",
+    "title": "Flowchart",
+    "url": "https://en.wikipedia.org/wiki/Flowchart",
+    "snippet": "A flowchart is a type of diagram that represents a workflow or process. A flowchart can also be defined as a diagrammatic representation of an algorithm."
+  },
+  {
+    "query": "Flow Chart",
+    "title": "Flowchart Maker & Online Diagram Software",
+    "url": "https://app.diagrams.net/",
+    "snippet": "draw.io is free online diagram software for making flowcharts, process diagrams, org charts, UML, ER and network diagrams."
+  },
+  {
+    "query": "Flow Chart",
+    "title": "Free Flowchart Maker - How To Create Flowcharts Online",
+    "url": "https://www.canva.com/online-whiteboard/flowcharts/",
+    "snippet": "Easy-to-use, completely online, and completely free. Canva's flowchart maker helps you visualize your processes and ideas."
+  },
+  {
+    "query": "Flow Chart",
+    "title": "What is a Flowchart",
+    "url": "https://www.lucidchart.com/pages/what-is-a-flowchart-tutorial",
+    "snippet": "A flowchart is a diagram that depicts a process, system or computer algorithm. They are widely used in multiple fields to document, study, plan, improve and ..."
+  },
+  {
+    "query": "Flow Chart",
+    "title": "What is a Flowchart? Process Flow ... - ASQ",
+    "url": "https://asq.org/quality-resources/flowchart?srsltid=AfmBOoqAeKj0AOfmjDqVEE6PueOlxqzllSjTJdYB4MDMstsaqQ04jSdk",
+    "snippet": "A flowchart is a common type of process map that visually represents the steps of a process, system, or workflow in sequential order."
+  },
+  {
+    "query": "Flow Chart",
+    "title": "Free Flowchart Maker - SmartDraw",
+    "url": "https://www.smartdraw.com/flowchart/flowchart-maker.htm?srsltid=AfmBOopIZNNkQH2lrvzVrZog3gBcAw9DMVvruQwj0SqtAIuzx2vof8_A",
+    "snippet": "SmartDraw's flowchart maker has templates, tools, and symbols to make flowcharts quickly. Easily add flowchart templates to Office and Google apps."
+  },
+  {
+    "query": "Flow Chart",
+    "title": "What is a Flow Chart?",
+    "url": "https://www.breezetree.com/articles/what-is-a-flow-chart",
+    "snippet": "A flow chart is a graphical or symbolic representation of a process. Each step in the process is represented by a different symbol and contains a short ..."
+  },
+  {
+    "query": "Flow Chart",
+    "title": "Draw a basic flow chart in draw.io",
+    "url": "https://www.drawio.com/doc/getting-started-basic-flow-chart",
+    "snippet": "Let's start with a basic flowchart to document a process. Flow charts let you visually describe a process or system."
+  },
+  {
+    "query": "Graphs",
+    "title": "Graphing Calculator",
+    "url": "https://www.desmos.com/calculator",
+    "snippet": "Explore math with our beautiful, free online graphing calculator. Graph functions, plot points, visualize algebraic equations, add sliders, animate graphs, and"
+  },
+  {
+    "query": "Graphs",
+    "title": "Graph Maker - Create online charts & diagrams in minutes",
+    "url": "https://www.canva.com/graphs/",
+    "snippet": "Easily create your customized charts & diagrams with Canva's free online graph maker. Choose from 20+ chart types & hundreds of templates."
+  },
+  {
+    "query": "Graphs",
+    "title": "Graph",
+    "url": "https://en.wikipedia.org/wiki/Graph",
+    "snippet": "Mathematics · Graph (discrete mathematics), a structure made of vertices and edges. Graph theory, the study of such graphs and their properties · Graph ( ..."
+  },
+  {
+    "query": "Graphs",
+    "title": "Introduction to Graph Data Structure",
+    "url": "https://www.geeksforgeeks.org/dsa/introduction-to-graphs-data-structure-and-algorithm-tutorials/",
+    "snippet": "A graph is a non-linear data structure made up of vertices (nodes) and edges (connections) that represent relationships between objects."
+  },
+  {
+    "query": "Graphs",
+    "title": "80 types of charts & graphs for data visualization (with ...",
+    "url": "https://www.datylon.com/blog/types-of-charts-graphs-examples-data-visualization",
+    "snippet": "The list consists of eighty types of charts and graphs, many of which you can create online for free with Datylon Report Studio, or with our chart maker plug- ..."
+  },
+  {
+    "query": "Graphs",
+    "title": "What Is a Graph in Math? Definition, Solved Examples, Facts",
+    "url": "https://www.splashlearn.com/math-vocabulary/geometry/graph",
+    "snippet": "In math, a graph can be defined as a pictorial representation or a diagram that represents data or values in an organized manner."
+  },
+  {
+    "query": "Graphs",
+    "title": "Free Graph Maker: Create Graphs & Charts in Minutes",
+    "url": "https://www.visme.co/graph-maker/",
+    "snippet": "Quickly create custom graphs and charts - 100% free. Choose from our template library and edit with easy-to-use online graph maker."
+  },
+  {
+    "query": "Graphs",
+    "title": "Data Visualization: Charts and Graphs - Subject Guides",
+    "url": "https://guides.library.unlv.edu/c.php?g=991477&p=9562156",
+    "snippet": "Charts and graphs are ways of displaying data visually but the difference lies in how they do so and why. Charts are tables and diagrams that ..."
+  },
+  {
+    "query": "Graphs",
+    "title": "A Gentle Introduction To Graph Theory | by Vaidehi Joshi",
+    "url": "https://medium.com/basecs/a-gentle-introduction-to-graph-theory-77969829ead8",
+    "snippet": "In order to truly know why we use graphs and what they are, we'll need to go deep down to the very roots of something that stems from discrete mathematics: ..."
+  },
+  {
+    "query": "G-Slides",
+    "title": "Google Slides: Presentation Slideshow Maker",
+    "url": "https://workspace.google.com/products/slides/",
+    "snippet": "Create stunning presentations with Google Slides. Discover slide templates for every use case, use AI to generate unique visualizations, and more."
+  },
+  {
+    "query": "G-Slides",
+    "title": "Google Slides: Sign-in",
+    "url": "https://docs.google.com/presentation/create",
+    "snippet": "Access Google Slides with a personal Google account or Google Workspace account (for business use)."
+  },
+  {
+    "query": "G-Slides",
+    "title": "Slidesgo: Free Google Slides themes and Powerpoint templates",
+    "url": "https://slidesgo.com/",
+    "snippet": "Create stunning presentations faster with AI · Go from idea to slides in seconds with AI and free templates for Google Slides, Canva, and PowerPoint."
+  },
+  {
+    "query": "G-Slides",
+    "title": "Google Slides - Apps on Google Play",
+    "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.slides&hl=en_US",
+    "snippet": "Create, edit, and collaborate on presentations from your Android phone or tablet with the Google Slides app."
+  },
+  {
+    "query": "G-Slides",
+    "title": "Google Slides - App Store - Apple",
+    "url": "https://apps.apple.com/us/app/google-slides/id879478102",
+    "snippet": "Create, edit, and collaborate on presentations with the Google Slides app. With Slides you can: Create new presentations or edit existing ones."
+  },
+  {
+    "query": "G-Slides",
+    "title": "Google Slides",
+    "url": "https://developers.google.com/workspace/slides",
+    "snippet": "Access and update Google Slides programmatically with popular programming languages, including Java, JavaScript, and Python."
+  },
+  {
+    "query": "G-Slides",
+    "title": "Google Slides cheat sheet",
+    "url": "https://support.google.com/a/users/answer/9300133?hl=en",
+    "snippet": "Google Slides cheat sheet. Create & collaborate with your team on professional pitch decks, project presentations, training modules, & more."
+  },
+  {
+    "query": "G-Slides",
+    "title": "Powell Peralta G-Slide Skateboard Wheels",
+    "url": "https://powell-peralta.com/skateboard-wheels/soft-slide-series/g-slides",
+    "snippet": "Powell Peralta G-Slides Skateboard Wheels 59mm 82a 4pk Yellow. Rating: 100%. 1 Review. $54.95. Add to Cart. Add to Compare. Powell Peralta G-Slides ..."
+  },
+  {
+    "query": "Presenation",
+    "title": "Edit presentations for free | Microsoft PowerPoint for the Web",
+    "url": "https://powerpoint.cloud.microsoft/",
+    "snippet": "Design presentations anywhere with Microsoft PowerPoint online. Access AI-powered design tools, high-quality templates, and collaborative features right ..."
+  },
+  {
+    "query": "Presenation",
+    "title": "Presentations and slides for any occasion",
+    "url": "https://www.canva.com/presentations/",
+    "snippet": "The only presentation software you'll ever need. Easily create beautiful slides online with free custom presentation templates and a massive media library."
+  },
+  {
+    "query": "Presenation",
+    "title": "Slidesgo: Free Google Slides themes and Powerpoint templates",
+    "url": "https://slidesgo.com/",
+    "snippet": "Create stunning presentations faster with AI · Go from idea to slides in seconds with AI and free templates for Google Slides, Canva, and PowerPoint."
+  },
+  {
+    "query": "Presenation",
+    "title": "Google Slides: Presentation Slideshow Maker",
+    "url": "https://workspace.google.com/products/slides/",
+    "snippet": "Create stunning presentations with Google Slides. Discover slide templates for every use case, use AI to generate unique visualizations, and more."
+  },
+  {
+    "query": "Presenation",
+    "title": "Presentation",
+    "url": "https://en.wikipedia.org/wiki/Presentation",
+    "snippet": "A presentation conveys information from a speaker to an audience. Presentations are typically demonstrations, introduction, lecture, or speech"
+  },
+  {
+    "query": "Presenation",
+    "title": "Presentation Zen",
+    "url": "https://presentationzen.com/",
+    "snippet": "The Presentation Zen® approach by Garr Reynolds helps professionals and educators create clear, engaging presentations through simplicity, storytelling, ..."
+  },
+  {
+    "query": "Presenation",
+    "title": "Best Free Online Presentation Software",
+    "url": "https://www.visme.co/presentation-software/",
+    "snippet": "Use our free online presentation software to create beautiful presentations that match your brand and set you apart from every else. Start now for free."
+  },
+  {
+    "query": "Presenation",
+    "title": "Google Slides: Sign-in",
+    "url": "https://docs.google.com/presentation/create",
+    "snippet": "Access Google Slides with a personal Google account or Google Workspace account (for business use)."
+  },
+  {
+    "query": "Presenation",
+    "title": "Gamma | Best AI Presentation Maker & Website Builder",
+    "url": "https://gamma.app/",
+    "snippet": "Gamma is your free-to-use AI design partner for creating effortless presentations, websites, and more. No coding or design skills required."
+  },
+  {
+    "query": "Presentation",
+    "title": "Edit presentations for free | Microsoft PowerPoint for the Web",
+    "url": "https://powerpoint.cloud.microsoft/",
+    "snippet": "Design presentations anywhere with Microsoft PowerPoint online. Access AI-powered design tools, high-quality templates, and collaborative features right ..."
+  },
+  {
+    "query": "Presentation",
+    "title": "Presentations and slides for any occasion",
+    "url": "https://www.canva.com/presentations/",
+    "snippet": "The only presentation software you'll ever need. Easily create beautiful slides online with free custom presentation templates and a massive media library."
+  },
+  {
+    "query": "Presentation",
+    "title": "Slidesgo: Free Google Slides themes and Powerpoint templates",
+    "url": "https://slidesgo.com/",
+    "snippet": "Create stunning presentations faster with AI · Go from idea to slides in seconds with AI and free templates for Google Slides, Canva, and PowerPoint."
+  },
+  {
+    "query": "Presentation",
+    "title": "Google Slides: Presentation Slideshow Maker",
+    "url": "https://workspace.google.com/products/slides/",
+    "snippet": "Create stunning presentations with Google Slides. Discover slide templates for every use case, use AI to generate unique visualizations, and more."
+  },
+  {
+    "query": "Presentation",
+    "title": "Presentation",
+    "url": "https://en.wikipedia.org/wiki/Presentation",
+    "snippet": "A presentation conveys information from a speaker to an audience. Presentations are typically demonstrations, introduction, lecture, or speech"
+  },
+  {
+    "query": "Presentation",
+    "title": "Presentation Zen",
+    "url": "https://presentationzen.com/",
+    "snippet": "The Presentation Zen® approach by Garr Reynolds helps professionals and educators create clear, engaging presentations through simplicity, storytelling, ..."
+  },
+  {
+    "query": "Presentation",
+    "title": "Best Free Online Presentation Software",
+    "url": "https://www.visme.co/presentation-software/",
+    "snippet": "Use our free online presentation software to create beautiful presentations that match your brand and set you apart from every else. Start now for free."
+  },
+  {
+    "query": "Presentation",
+    "title": "Google Slides: Sign-in",
+    "url": "https://docs.google.com/presentation/create",
+    "snippet": "Access Google Slides with a personal Google account or Google Workspace account (for business use)."
+  },
+  {
+    "query": "Presentation",
+    "title": "Gamma | Best AI Presentation Maker & Website Builder",
+    "url": "https://gamma.app/",
+    "snippet": "Gamma is your free-to-use AI design partner for creating effortless presentations, websites, and more. No coding or design skills required."
+  },
+  {
+    "query": "Print",
+    "title": "VistaPrint Official Website: Online Printing Services",
+    "url": "https://www.vistaprint.com/?srsltid=AfmBOornM8CWtbJGg-aWvmCjZpGEIzJh0VBX7wk69nY0-YqifhfvZc-Z",
+    "snippet": "VistaPrint online printing services help you create and order the best custom products: marketing materials, business cards, signage, promotional products, ..."
+  },
+  {
+    "query": "Print",
+    "title": "PRINT Magazine",
+    "url": "https://www.printmag.com/",
+    "snippet": "PRINT (founded in 1940) reports on and celebrates visual culture and the expression of graphic design in all its forms and mediums."
+  },
+  {
+    "query": "Print",
+    "title": "Print & Copy Services",
+    "url": "https://www.officedepot.com/l/print-and-copy/print-services",
+    "snippet": "Printing services can help your business stand out with design assistance for business cards, posters, banners and all your marketing material printing ..."
+  },
+  {
+    "query": "Print",
+    "title": "Online Printing Services | Business Cards, Postcards & More",
+    "url": "https://www.gotprint.com/home.html?srsltid=AfmBOoq4atT6fEeczN4if_oC3bfWom4VfbEAzfCynSc7zJXCZc-tjCCd",
+    "snippet": "Professional high-quality custom printing for large and small businesses. Postcards Postcards Starting at $10.96 Brochures Brochures Starting at $59.15"
+  },
+  {
+    "query": "Print",
+    "title": "Design and print in one place",
+    "url": "https://www.canva.com/print/",
+    "snippet": "Bring your designs to life. Canva Print lets you design and print products to be delivered to your door. It's planet-friendly printing, all in one place."
+  },
+  {
+    "query": "Print",
+    "title": "PRINT Definition & Meaning",
+    "url": "https://www.merriam-webster.com/dictionary/print",
+    "snippet": "an original work of art (such as a woodcut, etching, or lithograph) intended for graphic reproduction and produced by or under the supervision of the artist ..."
+  },
+  {
+    "query": "Print",
+    "title": "FedEx Office: Online Printing Services & Custom Print Products",
+    "url": "https://www.office.fedex.com/?srsltid=AfmBOoo7aHPdF8sIuA74s_2g25eIgTP5gbxyKEtRcn5dOGeyrHj4tVe1",
+    "snippet": "Create and print custom documents, signs, posters, cards, and more online. Explore convenient printing options and helpful services for personal and ..."
+  },
+  {
+    "query": "Python Coding",
+    "title": "Welcome to Python.org",
+    "url": "https://www.python.org/",
+    "snippet": "Get Started. Whether you're new to programming or an experienced developer, it's easy to learn and use Python. · Download. Python source code and installers are ..."
+  },
+  {
+    "query": "Python Coding",
+    "title": "Introduction to Python",
+    "url": "https://www.w3schools.com/python/python_intro.asp",
+    "snippet": "Python has syntax that allows developers to write programs with fewer lines than some other programming languages. Python runs on an interpreter system, meaning ..."
+  },
+  {
+    "query": "Python Coding",
+    "title": "Python Lab | Learn Real Python Coding in School",
+    "url": "https://code.org/en-US/tools/python-lab",
+    "snippet": "Python Lab lets students write and run real Python code in a classroom-friendly environment. Great for beginners in middle and high school."
+  },
+  {
+    "query": "Python Coding",
+    "title": "Python (programming language)",
+    "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+    "snippet": "Python is a high-level, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation."
+  },
+  {
+    "query": "Python Coding",
+    "title": "Best Python Courses + Tutorials",
+    "url": "https://www.codecademy.com/catalog/language/python",
+    "snippet": "Start your coding journey with Python courses and tutorials. From basic to advanced projects, grow your Python skills at Codecademy."
+  },
+  {
+    "query": "Python Coding",
+    "title": "Google's Python Class | Python Education",
+    "url": "https://developers.google.com/edu/python",
+    "snippet": "Welcome to Google's Python Class -- this is a free class for people with a little bit of programming experience who want to learn Python."
+  },
+  {
+    "query": "Python Coding",
+    "title": "Online Python - IDE, Editor, Compiler, Interpreter",
+    "url": "https://www.online-python.com/",
+    "snippet": "Build and Run your Python code instantly. Online-Python is a quick and easy tool that helps you to build, compile, test your python programs."
+  },
+  {
+    "query": "Python Coding",
+    "title": "Learn Python - Free Interactive Python Tutorial",
+    "url": "https://www.learnpython.org/",
+    "snippet": "Get started learning Python with DataCamp's free Intro to Python tutorial. Learn Data Science by completing interactive coding challenges and watching videos."
+  },
+  {
+    "query": "Questionnaire",
+    "title": "Questionnaire",
+    "url": "https://en.wikipedia.org/wiki/Questionnaire",
+    "snippet": "A questionnaire is a research instrument that consists of a set of questions (or other types of prompts) for the purpose of gathering information from ..."
+  },
+  {
+    "query": "Questionnaire",
+    "title": "What Is A Questionnaire? Definition, Examples, And Uses",
+    "url": "https://www.surveymonkey.com/mp/what-is-a-questionnaire/",
+    "snippet": "A questionnaire is a research tool that gathers quantitative or qualitative information from respondents through a series of questions or prompts."
+  },
+  {
+    "query": "Questionnaire",
+    "title": "Create Free Questionnaire Templates & Examples",
+    "url": "https://www.jotform.com/form-templates/category/questionnaire",
+    "snippet": "Questionnaire templates are pre-designed forms for collecting structured information. Jotform allows users to easily access and customize these templates."
+  },
+  {
+    "query": "Questionnaire",
+    "title": "Questionnaire Design Tip Sheet",
+    "url": "https://psr.iq.harvard.edu/book/questionnaire-design-tip-sheet",
+    "snippet": "This PSR Tip Sheet provides some basic tips about how to write good survey questions and design a good survey questionnaire."
+  },
+  {
+    "query": "Questionnaire",
+    "title": "Questionnaire: Definition, How to Design, Types & Examples",
+    "url": "https://www.qualtrics.com/articles/strategy-research/questionnaire/",
+    "snippet": "What is a questionnaire? A questionnaire is a research tool consisting of a set of questions or other 'prompts' to collect data from a set of ..."
+  },
+  {
+    "query": "Questionnaire",
+    "title": "Designing A Questionnaire - PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797036/",
+    "snippet": "A good questionnaire should be valid, reliable, clear, succinct and interesting. It is important to design the questionnaire based on a conceptual framework."
+  },
+  {
+    "query": "Questionnaire",
+    "title": "Questionnaire (research instrument) | Research Starters",
+    "url": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/questionnaire-research-instrument",
+    "snippet": "A questionnaire is a research instrument with questions for gathering information, using closed-ended or open-ended questions, and is valued for its efficiency."
+  },
+  {
+    "query": "Questionnaire",
+    "title": "QUESTIONNAIRE Definition & Meaning",
+    "url": "https://www.merriam-webster.com/dictionary/questionnaire",
+    "snippet": "1. a set of questions for obtaining statistically useful or personal information from individuals 2. a written or printed questionnaire often with spaces for ..."
+  },
+  {
+    "query": "Questionnaire",
+    "title": "Questionnaire Design | Methods, Question Types & ...",
+    "url": "https://www.scribbr.com/methodology/questionnaire/",
+    "snippet": "A questionnaire is a list of questions or items used to gather data from respondents about their attitudes, experiences, or opinions."
+  },
+  {
+    "query": "Referencing",
+    "title": "Free Harvard Referencing Generator [Updated for 2025]",
+    "url": "https://www.mybib.com/tools/harvard-referencing-generator",
+    "snippet": "A Harvard Referencing Generator is a tool that automatically generates formatted academic references in the Harvard style."
+  },
+  {
+    "query": "Referencing",
+    "title": "Free Citation Generator | APA, MLA, Chicago",
+    "url": "https://www.scribbr.com/citation/generator/",
+    "snippet": "Generate citations in APA, MLA, Chicago, and Harvard style with Scribbr's free Citation Generator. Trusted by students worldwide."
+  },
+  {
+    "query": "Referencing",
+    "title": "Cite This For Me: Harvard, APA, MLA Reference Generator",
+    "url": "https://www.citethisforme.com/",
+    "snippet": "Automatic works cited and bibliography formatting for MLA, APA and Chicago/Turabian citation styles. Now supports 7th edition of MLA."
+  },
+  {
+    "query": "Referencing",
+    "title": "Different styles & systems of referencing - Citing references",
+    "url": "https://libguides.reading.ac.uk/citing-references/referencingstyles",
+    "snippet": "This generic guide to citing references includes details of using the Chicago, Harvard, MHRA, OSCOLA and Vancouver styles."
+  },
+  {
+    "query": "Referencing",
+    "title": "Effective citing and referencing",
+    "url": "https://www.ibo.org/contentassets/76d2b6d4731f44ff800d0d06d371a892/effective-citing-and-referencing-en.pdf",
+    "snippet": "Citation and referencing: • shows respect for the work of others. • helps distinguish the author's work from the work of others who have contributed. • gives ..."
+  },
+  {
+    "query": "Referencing",
+    "title": "Reference examples - APA Style",
+    "url": "https://apastyle.apa.org/style-grammar-guidelines/references/examples",
+    "snippet": "Provides examples of references for periodicals; books and reference works; edited book chapters and entries in reference works; reports and gray literature ..."
+  },
+  {
+    "query": "Referencing",
+    "title": "MyBib – A New FREE APA, Harvard, & MLA Citation Generator",
+    "url": "https://www.mybib.com/",
+    "snippet": "MyBib is a free bibliography and citation generator that makes accurate citations for you to copy straight into your academic assignments and papers."
+  },
+  {
+    "query": "Referencing",
+    "title": "Referencing and citations | University Library",
+    "url": "https://www.lboro.ac.uk/services/library/topics/referencing-and-citations/",
+    "snippet": "Referencing is an important skill which helps others trace the sources and ideas you have used in your assignment or research."
+  },
+  {
+    "query": "Referencing",
+    "title": "Harvard - Referencing styles - a Practical Guide",
+    "url": "https://subjectguides.york.ac.uk/referencing-style-guides/harvard",
+    "snippet": "The Harvard style originated at Harvard University. It's been adapted by individual institutions, and there is no set manual or formatting rules, ..."
+  },
+  {
+    "query": "Research Paper",
+    "title": "Research paper",
+    "url": "https://files.eric.ed.gov/fulltext/EJ1172284.pdf",
+    "snippet": "The paper discusses the results of a study which explored advanced learners of English engagement with their mobile devices to develop learning experiences that ..."
+  },
+  {
+    "query": "Research Paper",
+    "title": "Research Paper - an overview | ScienceDirect Topics",
+    "url": "https://www.sciencedirect.com/topics/computer-science/research-paper",
+    "snippet": "A research paper is a common writing assignment in academia where students use a variety of sources to support a well-organized synthesis or argument, typically ..."
+  },
+  {
+    "query": "Research Paper",
+    "title": "Google Scholar",
+    "url": "https://scholar.google.com/",
+    "snippet": "Google Scholar provides a simple way to broadly search for scholarly literature. Search across a wide variety of disciplines and sources: articles, theses,"
+  },
+  {
+    "query": "Research Paper",
+    "title": "Writing a Research Paper - Purdue OWL",
+    "url": "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/research_papers/index.html",
+    "snippet": "Writing a research paper requires practice, diligence, organization, and patience. Key steps include choosing a topic, understanding the genre, and identifying ..."
+  },
+  {
+    "query": "Research Paper",
+    "title": "Research Paper Structure",
+    "url": "https://psychology.ucsd.edu/undergraduate-program/undergraduate-resources/academic-writing-resources/writing-research-papers/research-paper-structure.html",
+    "snippet": "A typical APA research paper includes: Title page, Abstract, Introduction, Methods, Results, Discussion, and References. Many also include Figures and Tables."
+  },
+  {
+    "query": "Research Paper",
+    "title": "Steps To Write A Great Research Paper",
+    "url": "https://cambridge-research.org/blogs/steps-to-write-a-great-research-paper/",
+    "snippet": "This guide will provide a succinct walkthrough on the step-by-step process of how you should write an academic research paper with a proper research paper ..."
+  },
+  {
+    "query": "Research Paper",
+    "title": "How To Write a Research Paper in ONE DAY (Step-by-Step AI ...",
+    "url": "https://www.youtube.com/watch?v=YdpFu6Fkr58&vl=en",
+    "snippet": "How To Write a Research Paper in ONE DAY (Step-by-Step AI-Enhanced Method). 3K views · 1 day ago ...more ..."
+  },
+  {
+    "query": "Research Paper",
+    "title": "How to Write Your First Research Paper - PubMed Central - NIH",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3178846/",
+    "snippet": "This paper presents guidelines on how to initiate the writing process and draft each section of a research manuscript."
+  },
+  {
+    "query": "Research Paper",
+    "title": "Writing a Research Paper – The Writing Center – UW–Madison",
+    "url": "https://writing.wisc.edu/handbook/planresearchpaper/",
+    "snippet": "Writing a research paper involves discovering a topic, finding sources, outlining, writing the introduction, body, conclusion, and revising the final draft."
+  },
+  {
+    "query": "Research Question",
+    "title": "How to Write a Research Question |... - GMU Writing Center",
+    "url": "https://writingcenter.gmu.edu/writing-resources/research-based-writing/how-to-write-a-research-question",
+    "snippet": "Research questions help writers focus their research by providing a path through the research and writing process."
+  },
+  {
+    "query": "Research Question",
+    "title": "Research Questions [pdf]",
+    "url": "https://www.sjsu.edu/writingcenter/docs/handouts/Research%20Questions.pdf",
+    "snippet": "A research question is a clear, concise, and open-ended question that centers your research for a paper, project, or literature review."
+  },
+  {
+    "query": "Research Question",
+    "title": "Formulation of Research Question – Stepwise Approach",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6322175/",
+    "snippet": "Formulation of research question (RQ) is an essentiality before starting any research. It aims to explore an existing uncertainty in an area of concern."
+  },
+  {
+    "query": "Research Question",
+    "title": "Writing Strong Research Questions | Criteria & Examples",
+    "url": "https://www.scribbr.com/research-process/research-questions/",
+    "snippet": "A research question pinpoints exactly what you want to find out in your work. A good research question is essential to guide your research paper, dissertation, ..."
+  },
+  {
+    "query": "Research Question",
+    "title": "First-Year Writing Seminar: Developing a Research Question",
+    "url": "https://guides.nyu.edu/fyws/research-question",
+    "snippet": "Determine and evaluate your research question · What aspects of the more general topic will you explore? · Is your research question clear? · Is ..."
+  },
+  {
+    "query": "Research Question",
+    "title": "Developing research questions - Library",
+    "url": "https://www.monash.edu/library/help/assignments-research/developing-research-questions",
+    "snippet": "The research question states the specific issue or problem that your assignment will focus on. It also outlines the task that you will need to complete."
+  },
+  {
+    "query": "Research Question",
+    "title": "Narrowing a Topic and Developing a Research Question",
+    "url": "https://libraries.indiana.edu/sites/default/files/Develop_a_Research_Question.pdf",
+    "snippet": "They provide: • a way to identify potential research topics. • a starting point to gather information on your topic. • an introduction to major works and key."
+  },
+  {
+    "query": "Research Question",
+    "title": "How to Write a Good Research Question Title (w/ Examples)",
+    "url": "https://blog.wordvice.com/how-to-write-a-hypothesis-or-research-question/",
+    "snippet": "A clear research question guides your research paper or thesis and states exactly what you want to find out, giving your work a focus and objective."
+  },
+  {
+    "query": "Research Question",
+    "title": "Research question",
+    "url": "https://en.wikipedia.org/wiki/Research_question",
+    "snippet": "A research question is \"a question that a research project sets out to answer\". Choosing a research question is an essential element of both quantitative and ..."
+  },
+  {
+    "query": "Research Question",
+    "title": "Developing a Research Question - Literature Reviews",
+    "url": "https://guides.lib.umich.edu/c.php?g=1209331&p=9129561",
+    "snippet": "The Research Question pinpoints the focus of the review. Your first step involves choosing, exploring, and focusing a topic."
+  },
+  {
+    "query": "Trace Table",
+    "title": "Trace Table - Light Box - App Store",
+    "url": "https://apps.apple.com/us/app/trace-table-light-box/id1217037946",
+    "snippet": "A simple, effective light box for tracing drawings and artwork. Trace drawings, photos, tattoos, flash, lettering, inking, line work, comics, homework, ..."
+  },
+  {
+    "query": "Trace Table",
+    "title": "Using Trace Tables",
+    "url": "https://www.101computing.net/using-trace-tables/",
+    "snippet": "A trace table is a technique used to test an algorithm and predict step by step how the computer will run the algorithm."
+  },
+  {
+    "query": "Trace Table",
+    "title": "Trace table",
+    "url": "https://en.wikipedia.org/wiki/Trace_table",
+    "snippet": "A trace table is a technique used to test algorithms in order to make sure that no logical errors occur while the calculations are being processed."
+  },
+  {
+    "query": "Trace Table",
+    "title": "Trace Table - Light Box - Apps on Google Play",
+    "url": "https://play.google.com/store/apps/details?id=com.sketchingapp.mobilesketch.arsketch&hl=en_US",
+    "snippet": "Trace Table - Light Box transforms your device into a digital tracing tool designed for artists, designers, and hobbyists. Whether you want to trace ..."
+  },
+  {
+    "query": "Trace Table",
+    "title": "Trace table - Testing - Higher Computing Science Revision",
+    "url": "https://www.bbc.co.uk/bitesize/guides/zg4j7ty/revision/4",
+    "snippet": "Trace tables allow programmers to trace variable values as code executes, displaying them in a table to identify errors."
+  },
+  {
+    "query": "Trace Table",
+    "title": "IMS 15.4 - TRACE TABLE command",
+    "url": "https://www.ibm.com/docs/en/ims/15.4.0?topic=commands-trace-table-command",
+    "snippet": "The `/TRACE TABLE` command, used with `SET`, starts or stops online tracing into specified trace tables, using keywords like `OPTION` and `TABLE`."
+  },
+  {
+    "query": "Trace Table",
+    "title": "Trace Table in Computer Science - IGCSE Revision Notes",
+    "url": "https://www.savemyexams.com/igcse/computer-science/cie/23/revision-notes/7-algorithm-design-and-problem-solving/validation-and-verification/trace-tables/",
+    "snippet": "A trace table tests algorithms for logic errors, showing output data and intermediary steps, and recording the algorithm's state at each step."
+  },
+  {
+    "query": "Trace Table",
+    "title": "Trace Table",
+    "url": "https://www.101computing.net/trace-table/",
+    "snippet": "Trace Table. Line Number, OUTPUT. + -, 1. + -, 2. Add Column, + -, + -. © 101computing.net."
+  },
+  {
+    "query": "Variables",
+    "title": "Variable (mathematics)",
+    "url": "https://en.wikipedia.org/wiki/Variable_(mathematics)",
+    "snippet": "In mathematics, a variable (from Latin variabilis 'changeable') is a symbol, typically a letter, that refers to an unspecified mathematical object."
+  },
+  {
+    "query": "Variables",
+    "title": "VARIABLE Definition & Meaning",
+    "url": "https://www.merriam-webster.com/dictionary/variable",
+    "snippet": "1 ... a ... able or apt to vary : subject to variation or changes ... variable winds ... variable costs ... b ... fickle, inconstant ... 2 ... characterized by ..."
+  },
+  {
+    "query": "Variables",
+    "title": "Types of Variables in Research & Statistics | Examples",
+    "url": "https://www.scribbr.com/methodology/types-of-variables/",
+    "snippet": "Variables can be defined by the type of data (quantitative or categorical) and by the part of the experiment (independent or dependent)."
+  },
+  {
+    "query": "Variables",
+    "title": "What is a Variable?",
+    "url": "https://www.w3schools.com/programming/prog_variables.php",
+    "snippet": "Variables are one of the most basic and essential concepts in programming, used to store values. What is a Variable? A variable has a name, and ..."
+  },
+  {
+    "query": "Variables",
+    "title": "What are Variables?",
+    "url": "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+    "snippet": "A variable is any factor, trait, or condition that can exist in differing amounts or types. Scientists try to figure out how the natural world works."
+  },
+  {
+    "query": "Variables",
+    "title": "Variables",
+    "url": "https://javascript.info/variables",
+    "snippet": "A variable is a “named storage” for data. We can use variables to store goodies, visitors, and other data. To create a variable in JavaScript, use the let ..."
+  },
+  {
+    "query": "Variables",
+    "title": "Variables",
+    "url": "https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/variables",
+    "snippet": "A variable is any characteristic, number, or quantity that can be measured or counted. A variable may also be called a data item."
+  },
+  {
+    "query": "Variables",
+    "title": "Variable Definition (Illustrated Mathematics Dictionary)",
+    "url": "https://www.mathsisfun.com/definitions/variable.html",
+    "snippet": "A symbol for a value we don't know yet. It is usually a letter like x or y. Example: in x + 2 = 6, x is the variable."
+  },
+  {
+    "query": "Irrelevant",
+    "title": "IRRELEVANT Definition & Meaning",
+    "url": "https://www.merriam-webster.com/dictionary/irrelevant",
+    "snippet": "The meaning of IRRELEVANT is not relevant : inapplicable. How to use irrelevant in a sentence."
+  },
+  {
+    "query": "Irrelevant",
+    "title": "IRRELEVANT | definition in the Cambridge English Dictionary",
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/irrelevant",
+    "snippet": "not related to what is being discussed or considered and therefore not important: She is more than capable of doing the job and her age is irrelevant."
+  },
+  {
+    "query": "Irrelevant",
+    "title": "Irrelevant - Definition, Meaning & Synonyms",
+    "url": "https://www.vocabulary.com/dictionary/irrelevant",
+    "snippet": "Irrelevant means not related to the subject at hand. If a rock star becomes irrelevant, it means people are not relating––or even listening––to his music ..."
+  },
+  {
+    "query": "Irrelevant",
+    "title": "432 Synonyms & Antonyms for IRRELEVANT",
+    "url": "https://www.thesaurus.com/browse/irrelevant",
+    "snippet": "Strongest matches: extraneous, immaterial, inappropriate, inconsequential, insignificant, pointless, trivial, unimportant, unnecessary, unrelated."
+  },
+  {
+    "query": "Irrelevant",
+    "title": "IRRELEVANT Definition & Meaning",
+    "url": "https://www.dictionary.com/browse/irrelevant",
+    "snippet": "adjective not relevant; not applicable or pertinent: His lectures often stray to interesting but irrelevant subjects."
+  },
+  {
+    "query": "Irrelevant",
+    "title": "IRRELEVANT definition in American English",
+    "url": "https://www.collinsdictionary.com/us/dictionary/english/irrelevant",
+    "snippet": "If you say that something is irrelevant, you mean that it is not important to or not connected with the present situation or discussion. He either ignored ..."
+  },
+  {
+    "query": "Irrelevant",
+    "title": "IRRELEVANT Synonyms: 44 Similar and Opposite Words",
+    "url": "https://www.merriam-webster.com/thesaurus/irrelevant",
+    "snippet": "Synonyms for IRRELEVANT: meaningless, immaterial, inapplicable, extraneous, useless, inappropriate, impertinent, beside the point; ..."
+  },
+  {
+    "query": "Irrelevant",
+    "title": "irrelevant",
+    "url": "https://en.wiktionary.org/wiki/irrelevant",
+    "snippet": "irrelevant · English · Danish · Dutch · German · Norwegian Bokmål · Norwegian Nynorsk · Swedish ..."
+  },
+  {
+    "query": "Irrelevant",
+    "title": "Irrelevant Definition & Meaning | Britannica Dictionary",
+    "url": "https://www.britannica.com/dictionary/irrelevant",
+    "snippet": "adjective [more irrelevant; most irrelevant] : not important or relating to what is being discussed right now : not relevant His comment is completely ..."
+  }
+]
